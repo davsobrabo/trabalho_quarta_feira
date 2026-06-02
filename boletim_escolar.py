@@ -1,4 +1,4 @@
-1# Função para calcular média das notas
+# Função para calcular média das notas
 def calcular_media(notas):
     return sum(notas) / len(notas)
 
